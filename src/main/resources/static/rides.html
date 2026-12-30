@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Rides | RideX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="rides.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Ride<span>X</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="booking.html">Book Ride</a>
+        <a href="rides.html">My Rides</a>
+        <a href="how-it-works.html">How It Works</a>
+    </nav>
+    <a href="booking.html" class="nav-btn">Book Now</a>
+</header>
+
+
+<main class="rides-page">
+
+    <div class="rides-heading">
+        <p class="eyebrow">YOUR JOURNEY WITH RIDEX</p>
+        <h1>My Rides</h1>
+        <p>Manage and view all your bookings in one place.</p>
+    </div>
+
+    <div class="ride-stats">
+        <div class="stat-card">
+            <span>Total Rides</span>
+            <h2 id="totalRides">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Confirmed</span>
+            <h2 id="confirmedRides">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Cancelled</span>
+            <h2 id="cancelledRides">0</h2>
+        </div>
+    </div>
+
+    <div class="rides-list-heading">
+        <h2>Your booking history</h2>
+        <button onclick="loadBookings()" class="refresh-btn">
+            ↻ Refresh
+        </button>
+    </div>
+
+    <div id="ridesList" class="rides-list">
+        <p>Loading your rides...</p>
+    </div>
+
+</main>
+
+<footer>
+    <a href="/" class="logo">Ride<span>X</span></a>
+    <p>Making every journey simpler. © 2026 RideX</p>
+</footer>
+
+<script src="rides.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RideX | Create Account</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+    <main class="auth-container">
+        <section class="auth-card">
+
+            <a href="index.html" class="brand">Ride<span>X</span></a>
+
+            <h1>Create your account</h1>
+            <p class="subtitle">Join RideX and make every journey easier.</p>
+
+            <form id="registerForm">
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number"
+                       minlength="10" maxlength="15" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create a password"
+                       minlength="8" required>
+
+                <button type="submit" id="registerButton">Create Account</button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="switch-link">
+                Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="register.js"></script>
+</body>
+</html>
